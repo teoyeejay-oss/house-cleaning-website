@@ -34,14 +34,23 @@ form.addEventListener('input',()=>{document.getElementById('form-status').hidden
     add(row.querySelector('.service-photo'), 50);
     add(row.querySelector('.service-copy'), 200);
   });
+  add(document.querySelector('.about-heading'), 40);
+  add(document.querySelector('.about-copy'), 180);
+  stagger('.process-grid > li', 145, 65);
   stagger('.gallery-grid > .comparison', 145, 80);
   stagger('.pricing-grid > .price-card', 165, 75);
+  stagger('.checklist-grid > article', 115, 55);
+  add(document.querySelector('.checklist-extra'), 90);
   stagger('.why-grid > article', 135, 60);
   stagger('.testimonial-grid > figure', 150, 65);
+  add(document.querySelector('.areas-copy'), 50);
+  add(document.querySelector('.areas-region'), 185);
   stagger('.form-grid > label', 90, 55, 320);
   add(form.querySelector(':scope > label'), 180);
   add(form.querySelector('.form-actions'), 210, 30);
   stagger('.faq-list > details', 105, 40, 270);
+  stagger('.final-cta h2, .final-cta p, .final-cta .button', 145, 40);
+  stagger('.footer-inner > *', 100, 40, 260);
 
   const observer = new IntersectionObserver(entries => {
     for (const entry of entries) {

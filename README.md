@@ -1,13 +1,8 @@
-# Linen & Oak
+# Linen & Oak — House Cleaning · V3
+A responsive single-page portfolio concept for a fictional Dallas cleaning business, based on the approved V2 design. V3 adds the brand story, service process, cleaning checklist, illustrative service areas, ZIP code field, expanded FAQ, final booking CTA and full footer.
 
-Premium, minimalist house cleaning website concept for a fictional Dallas business.
+Open `index.html` in your browser or serve the repository root using any static web server. No package manager or build step is required.
 
-This is the approved V2 portfolio demo. Features include responsive layouts, staggered scroll-reveal animations, subtle image parallax, before-and-after comparison sliders, pricing selection, FAQ, and a quote form demonstration.
+The quote form demonstrates the interaction only and does not store or transmit details. Prices, reviews, images, service areas, cleaning scope, operating hours and contact details are illustrative demo content. The email address is intentionally non-deliverable and the phone number is fictional.
 
-## Run locally
-
-Open `index.html` in your browser. No build step or installation is required. Keep `styles.css`, `script.js`, and the `assets/` folder alongside it.
-
-## Demo scope
-
-Prices, testimonials and photos are illustrative. The form validates input and demonstrates the request flow locally; it does not send emails or store customer data.
+Live portfolio: https://teoyeejay-oss.github.io/house-cleaning-website/

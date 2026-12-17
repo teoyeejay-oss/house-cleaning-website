@@ -50,3 +50,58 @@ h1,h2,h3,p,figure,blockquote{margin:0}h1,h2,h3,.brand span,.price,blockquote{fon
     .motion-ready [data-reveal] { --reveal-distance: 36px; }
   }
 }
+
+/* V3 — editorial, information-rich sections in the existing palette */
+.about{padding-block:78px 84px}
+.about-layout,.areas-layout{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}
+.about-heading h2,.areas-copy h2{font-size:clamp(50px,5.6vw,86px);line-height:.98}
+.about-heading .rule,.areas-copy .rule{margin:25px 0 0;width:57px}
+.about-copy{border-left:1px solid #cfc5b3;padding-left:clamp(24px,4vw,62px)}
+.about-copy h3,.checklist-extra h3{font-size:clamp(30px,3vw,43px);margin-bottom:16px}
+.about-copy p,.areas-copy p{font-size:17px;color:var(--muted);line-height:1.7;margin-bottom:16px}
+.about-copy .text-link{display:inline-block;margin-top:3px}
+.process-grid{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin:0;padding:0}
+.process-grid li{border-top:1px solid #cabda9;padding:25px 5px 0}
+.process-step{display:block;color:#826e54;font-family:Cormorant,Georgia,serif;font-size:48px;line-height:1;margin-bottom:19px}
+.process-grid h3{font-size:33px;margin-bottom:12px}
+.process-grid p{font-size:15px;color:var(--muted)}
+.checklist{padding-block:75px 42px}
+.checklist-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
+.checklist-grid article{background:var(--cream);border:1px solid #e4dccd;border-radius:17px;padding:25px 23px}
+.checklist-grid h3{font-size:32px;padding-bottom:16px;border-bottom:1px solid #e8e1d4;margin-bottom:16px}
+.checklist-grid ul,.areas-region ul{margin:0;padding:0;list-style:none}
+.checklist-grid li{position:relative;padding-left:20px;margin:10px 0;font-size:14px;color:var(--muted);line-height:1.5}
+.checklist-grid li:before{content:"";position:absolute;left:2px;top:5px;width:6px;height:10px;border-right:1.5px solid #8e7b5d;border-bottom:1.5px solid #8e7b5d;transform:rotate(40deg)}
+.checklist-extra{border-top:1px solid #d8cdbb;margin-top:32px;padding:26px 0 4px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.checklist-extra>div{max-width:750px}
+.checklist-extra h3{font-size:30px;margin-bottom:9px}
+.checklist-extra p{font-size:15px;color:var(--muted)}
+.areas-copy p{margin-top:21px;max-width:460px}
+.areas-region{background:var(--cream);border-radius:48% 48% 17px 17px / 27% 27% 17px 17px;padding:53px 36px 28px}
+.areas-region h3{text-align:center;font-size:34px;margin-bottom:25px}
+.areas-region ul{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+.areas-region li{border-bottom:1px solid #ded5c5;padding:10px 0;font-size:16px;display:flex;align-items:center;gap:10px}
+.areas-region li:before{content:"";width:6px;height:6px;background:#9a866b;border-radius:50%;flex:none}
+.area-note{margin-top:17px;font-size:12px;text-align:center;color:var(--muted)}
+.form-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+.form-grid label{grid-column:span 2}
+.form-grid label:last-child{grid-column:span 4}
+.final-cta{background:var(--ink);color:var(--cream);border-radius:var(--radius);text-align:center;padding-block:75px 83px;overflow:hidden;position:relative}
+.final-cta>div{position:relative;z-index:1}
+.final-cta h2{font-size:clamp(58px,7vw,100px);line-height:.9;letter-spacing:-.045em}
+.final-cta p{margin:22px 0 25px;color:#e0d7c6;font-size:17px}
+.final-cta:before,.final-cta:after{content:"";pointer-events:none;position:absolute;width:36%;height:115%;border:1px solid #e9e0d329;border-radius:50% 50% 0 0;top:22%}
+.final-cta:before{left:-13%}.final-cta:after{right:-13%}
+.footer-inner{display:grid;grid-template-columns:1.2fr .85fr .9fr 1.25fr;gap:32px;align-items:start;text-align:left;padding-block:48px 34px}
+.footer-brand p{margin-top:19px;line-height:1.7}
+.footer-inner h3{font-size:24px;color:var(--cream);margin-bottom:12px}
+.footer-links{display:flex;flex-direction:column;gap:6px}
+.footer-links a{font-size:14px;text-decoration:none;color:#e1dace}
+.footer-links a:hover{text-decoration:underline;text-underline-offset:4px}
+.footer-contact p{line-height:1.8;overflow-wrap:anywhere;margin-bottom:9px}
+.footer-contact small{font-size:11px;color:#bfb5a6}
+.footer-bottom{padding:17px 6.2% 23px;border-top:1px solid #ffffff26;display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:12px;color:#d5cbbd}
+@media(max-width:1050px){.header nav{gap:18px}.checklist-grid{grid-template-columns:repeat(2,1fr)}.footer-inner{grid-template-columns:1fr 1fr}.form-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.form-grid label,.form-grid label:last-child{grid-column:auto}.form-grid label:last-child{grid-column:span 2}}
+@media(max-width:850px){.header nav{gap:14px}.header nav>a:not(.button){font-size:12px}.header nav>.button{padding-inline:16px}.areas-region{padding-inline:23px}}
+@media(max-width:720px){.header nav{gap:13px}.header nav>a:not(.button){font-size:15px}.about-layout,.areas-layout{grid-template-columns:1fr;gap:28px}.about-heading h2,.areas-copy h2{font-size:56px}.about-heading .rule,.areas-copy .rule{margin-top:18px}.about-copy{border-left:0;padding:0}.about-copy p,.areas-copy p{font-size:16px}.process-grid{grid-template-columns:1fr;gap:20px}.process-grid li{padding-top:18px}.process-step{font-size:38px;margin-bottom:9px}.process-grid h3{font-size:32px}.checklist-grid{grid-template-columns:1fr;gap:12px}.checklist-grid article{padding:22px}.checklist-extra{flex-direction:column;align-items:flex-start;gap:17px}.areas-region{padding:43px 21px 23px}.areas-region h3{font-size:31px}.areas-region ul{gap:0 16px}.areas-region li{font-size:14px}.form-grid{grid-template-columns:1fr}.form-grid label:last-child{grid-column:auto}.final-cta{padding-block:56px 62px}.final-cta h2{font-size:60px}.final-cta p{font-size:15px}.footer-inner{grid-template-columns:1fr 1fr;gap:28px 22px;padding:35px 6%}.footer-brand,.footer-contact{grid-column:span 2}.footer-bottom{align-items:flex-start;flex-direction:column;gap:8px;padding-inline:6%}.footer-links a{font-size:14px}}
+@media(max-width:360px){.about-heading h2,.areas-copy h2{font-size:49px}.final-cta h2{font-size:53px}.areas-region li{font-size:13px}}
