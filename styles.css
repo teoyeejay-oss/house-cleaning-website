@@ -105,3 +105,17 @@ h1,h2,h3,p,figure,blockquote{margin:0}h1,h2,h3,.brand span,.price,blockquote{fon
 @media(max-width:850px){.header nav{gap:14px}.header nav>a:not(.button){font-size:12px}.header nav>.button{padding-inline:16px}.areas-region{padding-inline:23px}}
 @media(max-width:720px){.header nav{gap:13px}.header nav>a:not(.button){font-size:15px}.about-layout,.areas-layout{grid-template-columns:1fr;gap:28px}.about-heading h2,.areas-copy h2{font-size:56px}.about-heading .rule,.areas-copy .rule{margin-top:18px}.about-copy{border-left:0;padding:0}.about-copy p,.areas-copy p{font-size:16px}.process-grid{grid-template-columns:1fr;gap:20px}.process-grid li{padding-top:18px}.process-step{font-size:38px;margin-bottom:9px}.process-grid h3{font-size:32px}.checklist-grid{grid-template-columns:1fr;gap:12px}.checklist-grid article{padding:22px}.checklist-extra{flex-direction:column;align-items:flex-start;gap:17px}.areas-region{padding:43px 21px 23px}.areas-region h3{font-size:31px}.areas-region ul{gap:0 16px}.areas-region li{font-size:14px}.form-grid{grid-template-columns:1fr}.form-grid label:last-child{grid-column:auto}.final-cta{padding-block:56px 62px}.final-cta h2{font-size:60px}.final-cta p{font-size:15px}.footer-inner{grid-template-columns:1fr 1fr;gap:28px 22px;padding:35px 6%}.footer-brand,.footer-contact{grid-column:span 2}.footer-bottom{align-items:flex-start;flex-direction:column;gap:8px;padding-inline:6%}.footer-links a{font-size:14px}}
 @media(max-width:360px){.about-heading h2,.areas-copy h2{font-size:49px}.final-cta h2{font-size:53px}.areas-region li{font-size:13px}}
+
+
+/* V4 — clear, service-led pricing and recurring-care quotation */
+.price-card h3{min-height:2.08em;display:flex;align-items:center;justify-content:center}
+.price-fit{font-size:13px;line-height:1.4;margin-top:17px;color:var(--muted);font-weight:700}
+.signature .price-fit{color:#e4ddce}
+.price-card ul{margin-top:11px;margin-bottom:23px;line-height:1.8}
+.price-card .button{white-space:normal;max-width:100%}
+.recurring-price{max-width:1100px;margin:25px auto 0;background:var(--cream);border:1px solid #e2dbcd;border-radius:17px;padding:26px 30px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.recurring-price h3{font-size:32px;margin-bottom:7px}
+.recurring-price p{color:var(--muted);font-size:15px;max-width:660px}
+.recurring-price .button{flex:none}
+@media(max-width:1050px){.price-card{padding-inline:15px}.price-card h3{font-size:27px}.price-card .button{padding-inline:13px}.price-fit{min-height:2.8em;display:flex;align-items:center;justify-content:center}}
+@media(max-width:720px){.price-card h3{min-height:0;font-size:32px}.price-fit{min-height:0}.recurring-price{max-width:380px;flex-direction:column;align-items:flex-start;gap:18px;padding:23px}.recurring-price h3{font-size:31px}.recurring-price p{font-size:14px}}

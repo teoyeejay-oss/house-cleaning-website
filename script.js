@@ -39,6 +39,7 @@ form.addEventListener('input',()=>{document.getElementById('form-status').hidden
   stagger('.process-grid > li', 145, 65);
   stagger('.gallery-grid > .comparison', 145, 80);
   stagger('.pricing-grid > .price-card', 165, 75);
+  add(document.querySelector('.recurring-price'), 80);
   stagger('.checklist-grid > article', 115, 55);
   add(document.querySelector('.checklist-extra'), 90);
   stagger('.why-grid > article', 135, 60);
